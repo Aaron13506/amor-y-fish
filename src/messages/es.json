@@ -215,7 +215,7 @@
     "lastName": "Apellido",
     "lastNamePlaceholder": "Tu apellido",
     "phone": "Teléfono",
-    "phonePlaceholder": "(+58414) 000-00-00",
+    "phonePlaceholder": "+58 414-000-0000",
     "email": "Correo",
     "emailPlaceholder": "tu@correo.com",
     "cv": "Adjuntar Curriculum Vitae",
