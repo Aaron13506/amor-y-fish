@@ -16,6 +16,9 @@ import { bitter } from '@/ui/fonts';
 // olaclick
 import { withOlaClickPrices, PRICE_REVALIDATE } from '@/utility/olaclick';
 
+// vercel analytics
+import { Analytics } from '@vercel/analytics/next';
+
 // metadata
 export const metadata: Metadata = {
   title: 'Amor & Fish Restaurante',
@@ -84,6 +87,7 @@ export default async function LocaleLayout({
         <NextIntlClientProvider locale={locale} messages={messages}>
           {children}
         </NextIntlClientProvider>
+        <Analytics />
       </body>
     </html>
   );
