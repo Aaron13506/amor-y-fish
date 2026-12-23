@@ -1,14 +1,12 @@
 [
   {
-    "id": "Facebook",
-    "link": "https://www.facebook.com/p/Amor-Fish-100083294441355/"
-  },
-  {
     "id": "Instagram",
+    "handle": "@amoryfishrestaurante",
     "link": "https://www.instagram.com/amoryfishrestaurante/"
   },
   {
-    "id": "Threads",
-    "link": "https://www.threads.net/@amoryfishrestaurante"
+    "id": "TikTok",
+    "handle": "@amoryfishrestaurante",
+    "link": "https://www.tiktok.com/@amoryfishrestaurante"
   }
 ]

@@ -9,16 +9,23 @@ import socialMedia from '@/data/social-media.json';
 
 const SocialMediaLinks = () => {
   return (
-    <div className="flex items-center justify-center gap-[16px] lg:gap-[20px] xl:gap-[32px]">
-      {socialMedia.map((socialMedia, i) => (
+    <div className="flex flex-wrap items-center justify-center gap-4">
+      {socialMedia.map((item) => (
         <Link
-          href={socialMedia.link}
+          href={item.link}
           target="_blank"
-          key={i}
-          title={socialMedia.id}
-          className="flex aspect-square w-[54px] items-center justify-center rounded-full border-[1px] border-borderGray bg-accent text-[36px] transition-all duration-300 hover:bg-white hover:text-black"
+          rel="noopener noreferrer"
+          key={item.id}
+          title={`${item.id} ${item.handle}`}
+          className="group flex items-center gap-3 rounded-full border border-borderGray bg-tobaccoDark px-4 py-2.5 text-brightWhite transition-all duration-300 hover:border-accent hover:bg-accent hover:text-white"
         >
-          <SocialMediaIcon id={socialMedia.id} />
+          <span className="text-xl">
+            <SocialMediaIcon id={item.id} />
+          </span>
+          <span className="text-sm tracking-wide">
+            <span className="sr-only">{item.id} </span>
+            {item.handle}
+          </span>
         </Link>
       ))}
     </div>

@@ -10,10 +10,15 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        bgGray: '#1e1e1e',
-        bgDarkGray: '#121212',
-        borderGray: '#2d2d2d',
-        accent: '#e03e33',
+        // Paleta oficial Amor & Fish Restaurante (Pantone)
+        bgDarkGray: '#0F0D0D', // PANTONE 19-4010 My Soul (Negro)
+        bgGray: '#181413', // Superficie negra cálida con matiz tabaco
+        tobacco: '#6E4C4B', // PANTONE 18-1415 TCX Marron (Marrón Tabaco)
+        tobaccoDark: '#231A19', // Marrón tabaco profundo para tarjetas
+        borderGray: '#3B2B2A', // Borde sutil en marrón tabaco
+        accent: '#CA4286', // PANTONE 18-2330 TCX Fuchsia Fedora (Fucsia)
+        accentHover: '#DC5B9C',
+        brightWhite: '#F4F5F0', // PANTONE 11-0601 TPX Bright White (Blanco)
       },
       keyframes: {
         zoom: {

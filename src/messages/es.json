@@ -1,33 +1,71 @@
 {
   "Header": {
+    "eyebrow": "Cocina Nikkei · Corazón Venezolano · Est. 2021",
     "title": "Amor & Fish",
-    "subTitle": "Con amor todo se puede lograr",
-    "logo": "Logo",
-    "sushiImage": "Imagen de Sushi",
+    "subTitle": "Con pequeños detalles de amor todo es posible…",
+    "logo": "Logo Amor & Fish Restaurante",
+    "sushiImage": "Imagen de Amor & Fish Restaurante",
     "scroll": "Desplazarse",
     "hamburgerMenu": "Abrir Menú de Navegación"
   },
   "NavMenu": {
     "home": "Inicio",
+    "story": "Historia",
+    "manifesto": "Manifiesto",
     "menu": "Menú",
+    "reviews": "Reseñas",
+    "reservations": "Reservaciones",
     "atmosphere": "Ambiente",
     "access": "Ubicación",
     "navigationMenu": "Menú de Navegación",
-    "order": "Ordena Ya"
+    "order": "Nuestro Menú"
+  },
+  "Story": {
+    "eyebrow": "Est. 2021 · Caracas",
+    "title": "Nuestra Historia",
+    "p1": "Abrir un restaurante en 2021 era casi un acto de terquedad y estado de resiliencia. El mundo todavía reaprendía a sentarse cerca, a compartir platos al centro y a mirar a los ojos sin prisa. En medio de esa pausa larga, AMOR & FISH RESTAURANTE nació con una certeza humilde y sencilla con lo que se disponía. La gente no solo tenía hambre de comida sabrosa y saludable, sino que tenía hambre de ver el horizonte y experimentar un cambio de lo habitual.",
+    "p2": "No buscábamos replicar una postal de la playa ni decorar las paredes con adornos típicos relacionados al concepto marino de un restaurante típico localizado en el litoral. Queríamos crear y demostrar lo esencial de la vida: la honestidad y lo sencillo nos ayuda a mejorar cada día. En el mar no se admiten disfraces ni improvisaciones donde la prudencia y la humildad juegan un gran papel para la sobrevivencia. Un pescado fresco se delata en el brillo del ojo, en la firmeza de la carne y en ese aroma a mar. Empezamos con pocas mesas, proveedores que se convirtieron en cómplices de madrugada y una cocina donde la frescura, el fuego y los tonos cítricos trabajan para complementarse y nunca para tapar. Nuestra promesa sigue intacta: que al cruzar la puerta, el ruido y estrés de la ciudad baje un tono y el primer bocado sepa a marea recién llegada.",
+    "imageAlt": "Barco de sushi y ceviche servido por el equipo de Amor & Fish Restaurante",
+    "caption": "Frescura, fuego y tonos cítricos desde 2021"
+  },
+  "Manifesto": {
+    "eyebrow": "Nuestra Esencia",
+    "title": "Nuestro Manifiesto",
+    "pillar1Title": "Encuentros que Cruzan Fronteras",
+    "pillar1Text": "Creemos en los encuentros que cruzan fronteras y se quedan en la memoria. En nuestra cocina, el respeto, precisión, tradición e influencias con técnicas japonesas y alma peruana se abrazan con la intensidad vibrante de los sabores Nikkei, para cobrar vida propia con la calidez, el sabor, chispa y corazón venezolano. Más que una fusión, somos una celebración de culturas e ingenio servidas en un mismo plato.",
+    "pillar2Title": "Excelencia sin Atajos",
+    "pillar2Text": "Creemos que la excelencia comienza mucho antes de encender los fogones. Nace en la frescura impecable de cada ingrediente y se perfecciona en la dedicación de nuestra cocina, donde cada corte, cada textura y salsa responden a un solo estándar: la calidad sin atajos desde lo sencillo a lo más profundo de los sabores.",
+    "pillar3Title": "El Verdadero Lujo es Sentirse Bienvenido",
+    "pillar3Text": "Creemos que el verdadero lujo es sentirse bienvenido. Por eso cuidamos nuestro servicio con obsesión cariñosa, atendiendo lo grande y lo sutil: un gesto amable, humano, crea un ritmo perfecto en la mesa, y las sorpresas en cada bocado. Creemos fervientemente que la vida está hecha de pequeños detalles, y en ellos siempre ponemos todo nuestro corazón.",
+    "pillar4Title": "Platos al Centro para Compartir",
+    "pillar4Text": "Nos encanta ver los platos en el centro de cada mesa y ver el placer de los comensales probar y degustar opciones diversas sin prisa, reír fuerte y celebrar con amigos y familia, porque en AMOR & FISH RESTAURANTE siempre hay un buen motivo para compartir.",
+    "closing": "Por eso, hoy te invitamos a soltar la rutina, a ser feliz y a vivir nuestra experiencia con todos los sentidos."
   },
   "SushiTypes": {
+    "eyebrow": "Al Centro de la Mesa",
     "title": "Nuestras Especialidades",
     "nigiriSushiTitle": "Rolls Especiales",
-    "nigiriSushiDescription": "Descubre nuestros rolls de autor como el Fuji Roll Especial, el Alaska Especial Roll y el Soya Ebi Roll, preparados con ingredientes frescos y naturales.",
+    "nigiriSushiDescription": "Rolls preparados al momento con atún, salmón y aguacate fresco, equilibrando texturas crujientes, técnica japonesa y salsas de la casa.",
     "makiRollsTitle": "Ceviches Nikkei",
-    "makiRollsDescription": "Nuestros ceviches combinan la tradición peruana con un toque venezolano: pescados y mariscos frescos marinados con ingredientes naturales y mucho sabor.",
-    "sashimiPlatterTitle": "Fusión de Autor",
-    "sashimiPlatterDescription": "Creaciones únicas como la Sushi Pizza de Atún, el Sushi Burger de Salmón y el Tartar de Atún, donde la cocina nikkei se encuentra con la innovación venezolana.",
-    "intro": "Nuestra inspiración se basa en mezclar los sabores de origen de la gastronomía Nikkei (japonesa peruana) con el ingenio que nos caracteriza como venezolanos."
+    "makiRollsDescription": "Pescados y mariscos frescos marinados en tonos cítricos vibrantes, coronados con aguacate y acompañados de tostones dorados al punto.",
+    "sashimiPlatterTitle": "Barcos y Degustaciones",
+    "sashimiPlatterDescription": "Nuestros barcos y tablas de degustación están pensados para el centro de la mesa: ideales para probar sabores diversos y celebrar en buena compañía.",
+    "intro": "Cada plato celebra la precisión japonesa, el alma peruana y la chispa venezolana con ingredientes frescos de madrugada.",
+    "galleryEyebrow": "Experiencia Amor & Fish",
+    "galleryTitle": "Barcos & Degustaciones",
+    "gallerySubtitle": "Creaciones pensadas para compartir al centro de cada mesa, reír fuerte y disfrutar sin prisa.",
+    "gallery": {
+      "barcoCompleto": "Barco de Degustación Amor & Fish",
+      "degustacion11": "Tabla Corazón con Ceviche y Rolls",
+      "degustacion4": "Degustación Sushi Pizza de Salmón y Rolls Crispy",
+      "degustacion8": "Degustación Rolls Especiales y Croquetas",
+      "degustacion22": "Degustación Crispy para Compartir",
+      "barcoRolls": "Detalle de Rolls de Atún, Salmón y Aguacate"
+    }
   },
   "Preparation": {
-    "title": "Nuestra Filosofía",
-    "preparation": "En la vida siempre existirán pequeños detalles que nos crean un buen motivo especial para vigorizarnos, reconfortarnos y compartir con amigos, familia, o tu ser más querido."
+    "title": "Nuestra Promesa",
+    "preparation": "Recuerda que con pequeños detalles de amor todo es posible…"
   },
   "Menu": {
     "menu": "Menú",
@@ -128,8 +166,10 @@
     }
   },
   "Testimonials": {
-    "title": "Testimonios",
-    "source": "Reseñas publicadas por nuestros clientes en Google",
+    "eyebrow": "Comunidad Amor & Fish",
+    "title": "Reseñas",
+    "source": "Reseñas publicadas por nuestros clientes en Google Maps",
+    "googleMapsCta": "Ver y dejar reseñas en Google Maps",
     "rating": "{rating} de 5 estrellas",
     "testimonial1Name": "Jenny Nielsen",
     "testimonial1Testimonial": "“Excelente lugar, la comida es deliciosa, pedimos sushi y el pescado estaba fresco, también pedimos un plato tipo poke, con atún y quinoa, muy bueno. Los tragos bien preparados y la atención es buena, el personal es atento y amable.”",
@@ -140,22 +180,82 @@
   },
   "Atmosphere": {
     "title": "Ambiente",
-    "description": "Entendemos la necesidad y constante búsqueda de las personas de comer sano, sabroso y conveniente: eso es lo que caracteriza a un restaurante de comida casual, con mezcla de sabores distintivos y un ambiente donde impere la tranquilidad, la cordialidad y la alegría."
+    "description": "Entendemos la necesidad y constante búsqueda de las personas de comer sano, sabroso y conveniente: un espacio donde impere la tranquilidad, la cordialidad y la alegría."
   },
   "Reservation": {
-    "title": "¡Ordena Ya!",
-    "description": "Mediante nuestro sistema en línea puedes pedir todos nuestros platos desde la comodidad de tu casa u oficina, para ser entregado con nuestro propio delivery. Además, si prefieres pasarlo a buscar, lo puedes recoger sin bajarte de tu vehículo.",
-    "buttonText": "Ver Menú y Pedir",
-    "phoneTitle": "Reservaciones y consultas"
+    "eyebrow": "Vive la Experiencia",
+    "title": "Menú y Reservaciones",
+    "description": "Explora nuestra carta completa en línea para delivery o pick-up, o escríbenos directamente por WhatsApp para reservar tu mesa y compartir en Amor & Fish Restaurante.",
+    "menuCardTitle": "Nuestro Menú",
+    "menuCardDescription": "Consulta todos nuestros rolls, ceviches, barcos, degustaciones y bebidas en nuestra carta digital.",
+    "buttonText": "Ver Nuestro Menú",
+    "reserveCardTitle": "Reservaciones",
+    "reserveCardDescription": "Coordina tu mesa o celebración directamente con nuestro equipo a través de WhatsApp.",
+    "whatsappButton": "Reservar por WhatsApp",
+    "phoneTitle": "Móvil y WhatsApp"
   },
   "Access": {
-    "mapAlt": "Mapa de ubicación de Amor & Fish en Av. El Estadio con Av. Alma Mater, Los Chaguaramos, Caracas",
-    "title": "Ubicación",
+    "eyebrow": "Visítanos",
+    "mapAlt": "Mapa de ubicación de Amor & Fish Restaurante en Av. El Estadio con calle Alma Mater, Los Chaguaramos, Caracas",
+    "title": "¿Dónde Estamos?",
     "addressTitle": "Dirección",
-    "addressText": "Av. El Estadio, cruce con calle Alma Mater, Qta. Amor & Fish (a 100 metros de la CANTV), Urb. Los Chaguaramos, Caracas",
+    "addressText": "Av. El Estadio, cruce con calle Alma Mater, Qta. Amor & Fish Restaurante (a 100 metros de la CANTV), Urb. Los Chaguaramos, Caracas 1040.",
     "accessTitle": "Horario",
     "accessText": "Lunes a domingo, de 12:00 PM a 10:00 PM",
-    "enquiryTitle": "Consultas"
+    "enquiryTitle": "Móvil",
+    "emailTitle": "Correo",
+    "googleMapsButton": "Abrir en Google Maps"
+  },
+  "WorkWithUs": {
+    "eyebrow": "Únete al Equipo",
+    "title": "Trabaja con Nosotros",
+    "description": "En Amor & Fish Restaurante creemos que el verdadero lujo es sentirse bienvenido. Si te apasiona la gastronomía y el servicio con cariño, envíanos tu postulación.",
+    "firstName": "Nombre",
+    "firstNamePlaceholder": "Tu nombre",
+    "lastName": "Apellido",
+    "lastNamePlaceholder": "Tu apellido",
+    "phone": "Teléfono",
+    "phonePlaceholder": "(+58414) 000-00-00",
+    "email": "Correo",
+    "emailPlaceholder": "tu@correo.com",
+    "cv": "Adjuntar Curriculum Vitae",
+    "cvPlaceholder": "Seleccionar archivo (PDF, DOC, DOCX)",
+    "cvSelected": "Archivo seleccionado: {fileName}",
+    "cvNote": "Al enviar se abrirá tu aplicación de correo dirigida a {email} con tus datos completos; recuerda adjuntar tu archivo de Curriculum Vitae antes de enviarlo.",
+    "submit": "Enviar Postulación por Correo",
+    "directEmailLabel": "O escribe directamente a:",
+    "privacyPrefix": "Al enviar tus datos aceptas nuestra",
+    "privacyLink": "Política de Privacidad",
+    "sentNotice": "Listo: abrimos tu correo hacia {email}. Recuerda adjuntar el archivo «{fileName}» antes de enviarlo.",
+    "sentNoticeNoFile": "Listo: abrimos tu correo hacia {email}. Recuerda adjuntar tu Curriculum Vitae antes de enviarlo."
+  },
+  "Footer": {
+    "brand": "Amor & Fish Restaurante",
+    "rights": "Todos los derechos reservados",
+    "company": "Soluciones Aquatech, C.A. · RIF J-31152911-0",
+    "privacy": "Política de Privacidad",
+    "careers": "Trabaja con Nosotros",
+    "menu": "Nuestro Menú",
+    "followUs": "Síguenos en redes"
+  },
+  "PrivacyPolicy": {
+    "eyebrow": "Información Legal",
+    "title": "Política de Privacidad",
+    "backHome": "Volver al inicio",
+    "intro": "SOLUCIONES AQUATECH, C.A. es una empresa comprometida con salvaguardar la confidencialidad y protección de la información que usted nos proporciona. Su información personal se almacena de forma segura y se maneja con la máxima diligencia, garantizando absoluta confidencialidad y aplicando estándares de seguridad adecuados. Como parte de nuestro compromiso, hemos desarrollado la presente Política de Privacidad para describir cómo AMOR & FISH RESTAURANTE realizará el tratamiento de sus datos personales obtenidos a través del sitio web https://www.amoryfish.com (en adelante, el \"Sitio Web\").",
+    "section1Title": "I. ¿Quién es responsable del tratamiento de sus datos personales?",
+    "section1Body": "SOLUCIONES AQUATECH, C.A. (en adelante, \"AMOR & FISH RESTAURANTE\"), identificada con SENIAT RIF. N.° J-31152911-0 y con domicilio en AV. ABRAHAM LINCOLN, TORRE LINCOLN, PISO PH, OFICINA B, SABANA GRANDE, DISTRITO CAPITAL, CARACAS, VENEZUELA, APTO. 1050.",
+    "section2Title": "II. ¿Cuál es la finalidad del tratamiento de sus datos personales?",
+    "section2Body": "Los datos recopilados a través del Sitio Web serán utilizados conforme a las siguientes finalidades: a) Gestionar la potencial relación comercial, b) Gestionar los procesos de atracción y selección de talento, c) Atender las consultas enviadas, d) Brindar ofertas sobre nuestros servicios, y e) Analizar el uso del Sitio Web con fines estadísticos. AMOR & FISH RESTAURANTE le informa que los datos personales proporcionados no serán transferidos a ningún tercero, a nivel nacional o internacional, cuya intervención no sea estrictamente necesaria para el cumplimiento de las finalidades descritas en los puntos precedentes. Sin perjuicio de lo anterior, AMOR & FISH RESTAURANTE aclara que las responsables de los datos que el usuario proporciona a las plataformas en línea para la reserva de mesas en los restaurantes de nuestra marca AMOR & FISH RESTAURANTE son dichas plataformas. En estos casos, AMOR & FISH RESTAURANTE actúa únicamente como responsable del tratamiento con la finalidad de asignar una mesa al usuario, sin realizar ningún tratamiento adicional o posterior.",
+    "section3Title": "III. ¿Con quién compartimos la información recopilada en el Sitio Web?",
+    "section3Body": "AMOR & FISH RESTAURANTE declara expresamente que no transferirá los datos personales proporcionados por los titulares de los datos a través del Sitio Web a ningún tercero, ya sea a nivel nacional o internacional, salvo el flujo transfronterizo de datos que se detalla a continuación:",
+    "serverHostLabel": "Nombre del servidor",
+    "serverHostValue": "Vercel Inc.",
+    "serverLocationLabel": "Ubicación del servidor",
+    "serverLocationValue": "Estados Unidos (Red Edge Global)",
+    "serverWebLabel": "Servidor Web",
+    "serverWebValue": "www.amoryfish.com",
+    "contactPrompt": "Para cualquier consulta relacionada con esta Política de Privacidad puede escribirnos a"
   },
   "Other": {
     "backToTop": "Volver Arriba"

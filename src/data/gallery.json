@@ -1,0 +1,26 @@
+[
+  {
+    "id": "barcoCompleto",
+    "image": "/images/gallery/barco-12-completo.jpg"
+  },
+  {
+    "id": "degustacion11",
+    "image": "/images/gallery/degustacion-11.jpg"
+  },
+  {
+    "id": "degustacion4",
+    "image": "/images/gallery/degustacion-4.jpg"
+  },
+  {
+    "id": "degustacion8",
+    "image": "/images/gallery/degustacion-8.jpg"
+  },
+  {
+    "id": "degustacion22",
+    "image": "/images/gallery/degustacion-22.jpg"
+  },
+  {
+    "id": "barcoRolls",
+    "image": "/images/sushi-types/rolls-especiales.jpg"
+  }
+]

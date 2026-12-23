@@ -10,7 +10,10 @@ const loading = () => <Loading />;
 // components / sections
 import Header from '@/components/Header/Header';
 const ScrollToTop = dynamic(() => import('@/components/common/ScrollToTop'));
-const SushiTypes = dynamic(() => import('@/components/SushiTypes/SushiTypes'), {
+const OurStory = dynamic(() => import('@/components/Story/OurStory'), {
+  loading,
+});
+const Manifesto = dynamic(() => import('@/components/Manifesto/Manifesto'), {
   loading,
 });
 const Preparation = dynamic(
@@ -19,21 +22,15 @@ const Preparation = dynamic(
     loading,
   },
 );
-// OCULTO TEMPORALMENTE: la carta se muestra de nuevo cuando se corrijan los
-// precios duplicados en OlaClick. Para reactivarla, descomentar esto y el
-// <Menu /> de abajo, y la entrada "menu" en DesktopMenu/MobileMenu.
-// const Menu = dynamic(() => import('@/components/Menu/Menu'), {
-//   loading,
-// });
+const SushiTypes = dynamic(() => import('@/components/SushiTypes/SushiTypes'), {
+  loading,
+});
 const Testimonials = dynamic(
   () => import('@/components/Testimonials/Testimonials'),
   {
     loading,
   },
 );
-const Atmosphere = dynamic(() => import('@/components/Atmosphere/Atmosphere'), {
-  loading,
-});
 const Reservation = dynamic(
   () => import('@/components/Reservation/Reservation'),
   {
@@ -41,6 +38,9 @@ const Reservation = dynamic(
   },
 );
 const Access = dynamic(() => import('@/components/Access/Access'), {
+  loading,
+});
+const WorkWithUs = dynamic(() => import('@/components/WorkWithUs/WorkWithUs'), {
   loading,
 });
 const Footer = dynamic(() => import('@/components/Footer/Footer'), {
@@ -54,14 +54,14 @@ export default function Home() {
       {/* clip: las animaciones de entrada (Reveal) desplazan los bloques ±50px
           y en movil eso desbordaria el ancho de la pagina */}
       <main className="overflow-x-clip">
-        <SushiTypes />
+        <OurStory />
+        <Manifesto />
         <Preparation />
-        {/* OCULTO TEMPORALMENTE - ver comentario del import arriba */}
-        {/* <Menu /> */}
+        <SushiTypes />
         <Testimonials />
-        <Atmosphere />
         <Reservation />
         <Access />
+        <WorkWithUs />
       </main>
       <Footer />
       <ScrollToTop />

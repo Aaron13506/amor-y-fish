@@ -1,5 +1,8 @@
 {
-  "onlineOrder": "https://amor-fish.ola.click/products",
-  "whatsapp": "https://api.whatsapp.com/send/?phone=584142076159",
-  "directions": "https://goo.gl/maps/essT6gtwPWDQoWW49"
+  "onlineOrder": "https://amor-fish.ola.click/",
+  "whatsapp": "https://api.whatsapp.com/send/?phone=584142076159&text=Hola%2C%20quisiera%20hacer%20una%20reservaci%C3%B3n%20en%20Amor%20%26%20Fish%20Restaurante",
+  "whatsappDirect": "https://api.whatsapp.com/send/?phone=584142076159",
+  "directions": "https://maps.app.goo.gl/jKDQPAUTQxBAwcx58",
+  "reviews": "https://maps.app.goo.gl/jKDQPAUTQxBAwcx58",
+  "email": "amoryfish@gmail.com"
 }

@@ -11,12 +11,7 @@ import clsx from 'clsx';
 import { navHover } from '@/styles/navHover';
 
 // menu items data
-import navigationMenu from '@/data/navigation-menu.json';
-
-// OCULTO TEMPORALMENTE: se quita el enlace a la carta mientras la seccion esta
-// comentada en page.tsx, si no el ancla #menu no lleva a ninguna parte.
-// Para reactivar: borrar esta linea y volver a importar el json como `menu`.
-const menu = navigationMenu.filter((item) => item !== 'menu');
+import menu from '@/data/navigation-menu.json';
 
 const MobileMenu = ({
   setIsMobileMenuOpen,
@@ -28,7 +23,7 @@ const MobileMenu = ({
     <LazyMotion features={domAnimation}>
       <m.div
         id="mobile-menu"
-        className="fixed top-0 z-30 flex h-screen w-full items-start justify-center bg-black/90 pt-12 text-[clamp(1.25rem,2vw,1.5rem)] text-white"
+        className="fixed top-0 z-30 flex h-screen w-full items-start justify-center bg-bgDarkGray/95 pt-20 text-[clamp(1.2rem,2vw,1.5rem)] text-brightWhite backdrop-blur-md"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         exit={{ opacity: 0 }}
@@ -51,7 +46,9 @@ const MobileMenu = ({
                 >
                   {t(item)}
                 </a>
-                <div className="aspect-square w-2 select-none rounded-full bg-accent" />
+                {i < menu.length - 1 && (
+                  <div className="aspect-square w-1.5 select-none rounded-full bg-accent" />
+                )}
               </li>
             ))}
           </ul>

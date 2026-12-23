@@ -10,26 +10,33 @@ import Reveal from '../common/Reveal';
 const Preparation = () => {
   const t = useTranslations('Preparation');
   return (
-    <section className="relative flex h-[360px] w-full items-center justify-center overflow-hidden sm:h-[420px] md:h-screen">
+    <section className="relative flex min-h-[380px] w-full items-center justify-center overflow-hidden py-16 sm:min-h-[440px] md:min-h-[70vh]">
       <h2 className="sr-only">{t('title')}</h2>
       <Image
         src="/images/preparation/bg.jpg"
-        alt="Background"
+        alt=""
         aria-hidden="true"
         fill
         sizes="100vw"
         className="object-cover object-left"
       />
-      {/* movil: la foto no deja hueco libre, asi que va velo parejo y texto centrado */}
-      <div aria-hidden="true" className="absolute inset-0 bg-black/60 md:hidden" />
-      {/* escritorio: solo se oscurece la derecha, donde cae el texto */}
+      {/* movil: velo parejo sobre toda la foto */}
       <div
         aria-hidden="true"
-        className="absolute inset-0 hidden bg-gradient-to-l from-black/80 via-black/40 to-transparent md:block"
+        className="absolute inset-0 bg-bgDarkGray/75 md:hidden"
       />
-      <div className="relative h-full w-[1296px] max-w-[95%]">
-        <Reveal className="absolute inset-x-0 top-1/2 -translate-y-1/2 rounded-[32px] p-2 md:inset-x-auto md:right-[5%] md:max-w-[46%] md:bg-black/10 md:p-[48px] lg:right-0">
-          <p className="text-center text-[clamp(17px,2px_+_3vw,50px)] leading-[1.5] drop-shadow-md md:leading-normal">
+      {/* escritorio: velo tabaco oscuro a la derecha donde vive la frase */}
+      <div
+        aria-hidden="true"
+        className="absolute inset-0 hidden bg-gradient-to-l from-bgDarkGray/95 via-tobaccoDark/75 to-transparent md:block"
+      />
+      <div className="relative flex w-[1296px] max-w-[92%] justify-center md:justify-end">
+        <Reveal
+          threshold={0.15}
+          className="flex max-w-[620px] flex-col items-center gap-5 rounded-[28px] border border-borderGray/60 bg-bgDarkGray/45 p-7 text-center backdrop-blur-[2px] md:items-start md:p-10 md:text-left"
+        >
+          <div className="h-[2px] w-16 bg-accent" />
+          <p className="text-[clamp(22px,10px_+_2.4vw,42px)] uppercase leading-[1.3] tracking-[0.04em] text-brightWhite drop-shadow-md">
             {t('preparation')}
           </p>
         </Reveal>

@@ -18,30 +18,32 @@ import { withOlaClickPrices, PRICE_REVALIDATE } from '@/utility/olaclick';
 
 // metadata
 export const metadata: Metadata = {
-  title: 'Amor & Fish',
+  title: 'Amor & Fish Restaurante',
   description:
-    'Amor & Fish - Restaurante de cocina nikkei (japonesa-peruana) con toque venezolano en Caracas. Sushi, ceviches y mariscos frescos.',
+    'Amor & Fish Restaurante - Cocina Nikkei (japonesa-peruana) con calidez y corazón venezolano en Los Chaguaramos, Caracas. Sushi, ceviches, barcos y degustaciones.',
   keywords: [
     'sushi',
     'mariscos',
+    'cocina nikkei',
     'restaurante',
     'restaurante de mariscos',
     'restaurante de sushi',
     'amor y fish',
+    'los chaguaramos caracas',
   ],
   icons: { icon: '/images/favicon.png' },
-  metadataBase: new URL('https://amoryfish.com'),
+  metadataBase: new URL('https://www.amoryfish.com'),
   openGraph: {
     type: 'website',
     locale: 'es_ES',
     url: '/',
-    title: 'Amor & Fish',
-    siteName: 'Amor & Fish',
+    title: 'Amor & Fish Restaurante',
+    siteName: 'Amor & Fish Restaurante',
     description:
-      'Amor & Fish - Restaurante de cocina nikkei (japonesa-peruana) con toque venezolano en Caracas. Sushi, ceviches y mariscos frescos.',
+      'Amor & Fish Restaurante - Cocina Nikkei (japonesa-peruana) con calidez y corazón venezolano en Los Chaguaramos, Caracas. Sushi, ceviches, barcos y degustaciones.',
     images: {
       url: '/images/screenshots/home.webp',
-      alt: 'Amor & Fish',
+      alt: 'Amor & Fish Restaurante',
       width: 1200,
       height: 654,
       type: 'image/webp',
@@ -50,9 +52,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Amor & Fish',
+    title: 'Amor & Fish Restaurante',
     description:
-      'Amor & Fish - Restaurante de cocina nikkei (japonesa-peruana) con toque venezolano en Caracas. Sushi, ceviches y mariscos frescos.',
+      'Amor & Fish Restaurante - Cocina Nikkei (japonesa-peruana) con calidez y corazón venezolano en Los Chaguaramos, Caracas.',
     images: '/images/screenshots/home.webp',
   },
 };
@@ -78,7 +80,7 @@ export default async function LocaleLayout({
   } catch (error) {}
   return (
     <html lang={locale} className="scroll-smooth">
-      <body className={clsx('bg-bgGray text-white', bitter.className)}>
+      <body className={clsx('bg-bgDarkGray text-brightWhite', bitter.className)}>
         <NextIntlClientProvider locale={locale} messages={messages}>
           {children}
         </NextIntlClientProvider>

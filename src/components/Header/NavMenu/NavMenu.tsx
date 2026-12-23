@@ -34,7 +34,7 @@ const NavMenu = () => {
           <MobileMenu setIsMobileMenuOpen={setIsMobileMenuOpen} />
         )}
       </AnimatePresence>
-      <div className="fixed top-0 z-40 flex min-h-[42px] w-full items-center justify-between bg-black/70 px-4 text-[clamp(1rem,2vw,1.5rem)] text-white backdrop-blur-sm md:min-h-[64px] md:justify-end md:px-8 2xl:px-12">
+      <div className="fixed top-0 z-40 flex min-h-[54px] w-full items-center justify-between border-b border-borderGray/50 bg-bgDarkGray/80 px-4 text-[clamp(1rem,1.6vw,1.25rem)] text-brightWhite backdrop-blur-md md:min-h-[68px] md:justify-end md:px-8 2xl:px-12">
         <div className="z-10 md:hidden">
           <Hamburger
             onToggle={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
